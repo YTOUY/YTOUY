@@ -2,32 +2,24 @@
 
 # Привет, я YTOUY
 
-Веду [@zawetqq](https://t.me/zawetqq) и делаю инструменты для задач, которые часто повторяются в работе над сайтами. Например, когда нужно подготовить папку фотографий к публикации или понять, откуда пришли подписчики.
+Веду [@zawetqq](https://t.me/zawetqq). Разбираюсь, как работать с ИИ-агентами на Windows, и собираю инструменты, которыми пользуюсь сам. В канале делюсь находками с GitHub и показываю, как их запустить.
 
-В канале показываю, что получилось собрать с помощью ИИ, делюсь приёмами для вёрстки и разбираю код своих проектов. В [чате](https://t.me/zawet_ai) можно задать вопрос или [показать свою работу](https://t.me/zawet_ai/7).
+## [Zawet AI](https://github.com/YTOUY/zawet-ai)
 
-## Что можно попробовать
+Когда находишь полезный навык, хочется понять, что он сделает с проектом. В Zawet AI можно найти его на skills.sh, прочитать инструкции, посмотреть скрипты и только потом установить в Codex, Claude Code или Cursor.
 
-| Проект | Что получится | Код |
-| --- | --- | --- |
-| [Pixfold](https://zawetqq.rest/pixfold/) | Загрузи серию изображений, сравни качество до и после сжатия и скачай готовые WebP одним архивом. | [Репозиторий](https://github.com/YTOUY/pixfold) |
-| [Rowdesk](https://zawetqq.rest/rowdesk/) | Вставь выгрузку из таблицы, убери дубли и сравни каналы по переходам. График можно сохранить в SVG. | [Репозиторий](https://github.com/YTOUY/rowdesk) |
-| [Motionkit](https://zawetqq.rest/motionkit/) | Подбери анимацию для интерфейса и скопируй CSS. Рядом ещё пять инструментов для макетов, промптов и работы с кодом. | [Репозиторий](https://github.com/YTOUY/motionkit) |
+[Скачать для Windows](https://github.com/YTOUY/zawet-ai/releases/latest) · [Возможности и инструкции](https://zawetqq.rest/ai/) · [Код](https://github.com/YTOUY/zawet-ai)
 
-Оба редактора файлов работают прямо в браузере. Чтобы посмотреть, как всё устроено, открой встроенный пример.
+[![Каталог навыков](https://raw.githubusercontent.com/YTOUY/zawet-ai/main/docs/skills.png)](https://github.com/YTOUY/zawet-ai)
 
-[Канал](https://t.me/zawetqq) · [Помощь](https://t.me/zawet_ai/10) · [Идеи для новых функций](https://t.me/zawet_ai/6) · [Сообщить об ошибке](https://t.me/zawet_ai/9)
+[Канал](https://t.me/zawetqq) · [Чат](https://t.me/zawet_ai) · [Помощь](https://t.me/zawet_ai/10) · [Показать свой проект](https://t.me/zawet_ai/7)
 
 ---
 
 ## Hi, I’m YTOUY
 
-I build browser tools for everyday web projects and write about AI-assisted development at [@zawetqq](https://t.me/zawetqq). I share experiments, interface details and lessons from building these projects. You can [join the chat](https://t.me/zawet_ai) or [show what you’re working on](https://t.me/zawet_ai/7).
+I build tools for working with AI agents on Windows. I write about the projects I try, what works and how to get started on [Telegram](https://t.me/zawetqq).
 
-- **[Pixfold](https://zawetqq.rest/pixfold/)** — resize a folder of photos, compare image quality and download the batch as a ZIP. [Source](https://github.com/YTOUY/pixfold)
-- **[Rowdesk](https://zawetqq.rest/rowdesk/)** — clean up a CSV, compare categories and export an SVG chart. [Source](https://github.com/YTOUY/rowdesk)
-- **[Motionkit](https://zawetqq.rest/motionkit/)** — preview a transition and copy its CSS, or explore five companion tools for building interfaces. [Source](https://github.com/YTOUY/motionkit)
+My current project is [Zawet AI](https://github.com/YTOUY/zawet-ai). Search skills.sh, inspect a skill's files before installing it and keep track of the version you added to Codex, Claude Code or Cursor.
 
-Pixfold and Rowdesk process files locally. Both include sample data so you can try them without uploading anything.
-
-[Telegram](https://t.me/zawetqq) · [Get help](https://t.me/zawet_ai/10) · [Suggest a feature](https://t.me/zawet_ai/6) · [Report a bug](https://t.me/zawet_ai/9)
+[Windows downloads](https://github.com/YTOUY/zawet-ai/releases/latest) · [Community](https://t.me/zawet_ai) · [Get help](https://t.me/zawet_ai/10)
